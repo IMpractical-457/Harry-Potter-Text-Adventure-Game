@@ -314,9 +314,9 @@ while True:
         command = command.strip().lower()
 
         entered_password = None
-        if command.startswith("say "):
-            entered_password = command.split(maxsplit=1)[1].strip().lower()
-        elif command == "wattlebird":
+        # if command.startswith("say "):
+        #     entered_password = command.split(maxsplit=1)[1].strip().lower()
+        if command == "wattlebird":
             entered_password = "wattlebird"
 
         if entered_password:
